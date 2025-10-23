@@ -1,0 +1,5 @@
+const content = document.getElementById("content")
+
+const navigation = document.createElement("nav")
+navigation.textContent = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias suscipit obcaecati, explicabo reprehenderit, eligendi eveniet non, quisquam illo neque repellat maiores molestiae libero eos natus porro assumenda sit omnis veniam!";
+
