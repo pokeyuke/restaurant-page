@@ -1,0 +1,8 @@
+export default function loadMenu(){
+
+    const container = document.getElementById
+
+
+
+
+}

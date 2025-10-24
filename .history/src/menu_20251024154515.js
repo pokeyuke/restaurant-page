@@ -1,0 +1,18 @@
+export default function loadMenu(){
+
+    const container = document.getElementById("container")
+
+    const menuDiv = document.createElement("div")
+
+    const heading = document.createElement("h2")
+
+    heading.textContent("Take a look at our menu!")
+
+    const list = document.createElement("ul")
+    const items = ["grilled cheese", "tortillas", "club sandwich", "PB & jam sandwic"]
+    items.forEach(item => {})
+
+
+
+
+}

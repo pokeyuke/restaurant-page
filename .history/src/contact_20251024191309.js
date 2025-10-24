@@ -1,0 +1,12 @@
+export default function loadContact(){
+
+    const content = document.getElementById("content")
+
+    const infoDiv = document.createElement("div")
+
+    const 
+
+
+
+
+}
